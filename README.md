@@ -2,7 +2,7 @@
 
 Author: Pablo Cuesta Sánchez\
 Academic Year: 2025-2026\
--- Master in Computational and Applied Mathematics --
+-- Master in Computational and Applied Mathematics UC3M--
 
 ## Overview
 
@@ -27,7 +27,7 @@ The following parameter sets are used to evaluate the scalability of the propose
 
 | Profile | λ | κ | μ | N | Purpose |
 |----------|---|---|---|---|---------|
-| Toy | 64 | 8 | 8 | 4 | Functional testing and debugging |
+| Toy | 64 | 8 | 8 | 4 | Functional testing |
 | Small | 128 | 16 | 16 | 8 | Preliminary performance evaluation |
 | Medium | 128 | 32 | 32 | 20 | Baseline configuration |
 | Large | 128 | 64 | 64 | 40 | Scalability analysis |
