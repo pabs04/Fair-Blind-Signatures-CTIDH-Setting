@@ -1,7 +1,7 @@
 # FAIR BLIND SIGNATURE SCHEME IN THE CSIDH SETTING
 
 Author: Pablo Cuesta Sánchez\
-Academic Year: 2026\
+Academic Year: 2025-2026\
 -- Master in Computational and Applied Mathematics --
 
 ## Overview
