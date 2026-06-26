@@ -1,0 +1,12 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/pablo/Escritorio/HARDENEDCTIDH-fbs/src/common/uintbig2047m4l205.s
+uintbig_namespace.h
+/home/pablo/Escritorio/HARDENEDCTIDH-fbs/src/common/uintbig_namespace.h
+

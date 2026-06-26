@@ -1,0 +1,2 @@
+param_set,run,profile,lambda_bits,kappa,mu,N,rounds,time_ms,cycles,fp_mul,fp_sqr,fp_add,group_actions,public_key_bytes,signer_secret_key_bytes,signature_bytes
+2047m6l194,0,Small,128,16,16,8,16,661947.702335,1728489814384,4152055,2001046,6424316,1039,4224,2336,72549

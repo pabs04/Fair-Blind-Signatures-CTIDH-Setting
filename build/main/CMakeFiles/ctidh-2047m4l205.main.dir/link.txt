@@ -1,0 +1,1 @@
+/usr/bin/cc  -std=gnu99 -mavx2 -madx -Wall -Wextra -Wpedantic -Wl,--dependency-file=CMakeFiles/ctidh-2047m4l205.main.dir/link.d "CMakeFiles/ctidh-2047m4l205.main.dir/ctidh.c.o" -o ctidh-2047m4l205.main  ../lib/libsecsidh.a -lgmp ../src/librng.a

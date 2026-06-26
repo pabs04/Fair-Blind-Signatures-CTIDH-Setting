@@ -1,0 +1,6 @@
+param_set,run,profile,stage,lambda_bits,kappa,mu,N,rounds,fairness_bytes,time_ms,cycles,fp_mul,fp_sqr,fp_add,group_actions,seed_refreshes,challenge_weight,opened,signed,signature_bytes,verify_run,verify_ok
+2047m6l194,0,Toy,input_setup,64,8,8,4,8,8,112182.335827,292932106098,663356,250084,1083945,135,135,0,0,0,0,0,0
+2047m6l194,0,Toy,user_challenges,64,8,8,4,8,8,118435.755643,309261091489,3487247,1774647,5311404,128,128,32,4,4,18181,0,0
+2047m6l194,0,Toy,cut_and_choose,64,8,8,4,8,8,0.004184,10792,0,0,0,0,0,32,4,4,18181,0,0
+2047m6l194,0,Toy,finalize,64,8,8,4,8,8,0.338106,882662,0,0,0,0,0,32,4,4,18181,0,0
+2047m6l194,0,Toy,user_total,64,8,8,4,8,8,118436.097933,309261984943,3487247,1774647,5311404,128,128,32,4,4,18181,0,0
