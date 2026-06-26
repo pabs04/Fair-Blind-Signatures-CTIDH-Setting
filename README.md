@@ -6,7 +6,7 @@ Academic Year: 2026\
 
 ## Overview
 
-This FBS code is wired to the local hardenedCTIDH implementation in the repository root. Public keys are serialized as the 2047m6l194-bit Montgomery coefficient and private keys use the CSIDH exponent vector from `ctidh.h`.
+This FBS code is wired to the local hardenedCTIDH implementation in the repository root. Public keys are serialized as the 2047m6l194-bit Montgomery coefficient and private keys use the CSIDH exponent vector from `ctidh.h`. The original implementation can be found at FBS folder. The computed results can be found at build/FBS/results.
 
 ## Description of FBS
 
